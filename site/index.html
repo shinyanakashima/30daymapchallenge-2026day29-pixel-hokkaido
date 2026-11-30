@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hokkaido in pixels</title>
+<meta name="description" content="Hokkaido's terrain from GSI elevation data, averaged into big pixels and painted with 16 colours. #30DayMapChallenge 2026 Day 29: Raster.">
+<meta property="og:title" content="Hokkaido in pixels">
+<meta property="og:description" content="Hokkaido's terrain as pixel art, from 16 km pixels down to the real relief.">
+<meta property="og:image" content="screenshot.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4' shape-rendering='crispEdges'%3E%3Crect width='4' height='4' fill='%231f2f4a'/%3E%3Crect x='1' y='1' width='2' height='2' fill='%2364a358'/%3E%3Crect x='2' y='1' width='1' height='1' fill='%23c3874c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main class="layout">
+  <section class="stage-wrap" aria-label="Map">
+    <div id="stage" class="stage">
+      <img id="map" alt="Hokkaido as pixel art" width="2448" height="2160">
+      <div id="labels" class="labels" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <aside class="panel">
+    <div class="kicker"><span>#30DayMapChallenge · Day 29 · Raster</span>
+      <button id="lang" class="btn" type="button">日本語</button></div>
+    <h1 data-i18n="title">Hokkaido in pixels</h1>
+    <p class="lead" data-i18n="lead"></p>
+
+    <div class="ctl">
+      <label for="level" class="ctl-label" data-i18n="sizeLabel">Pixel size</label>
+      <input id="level" type="range" min="0" max="4" step="1" value="0">
+      <div class="ticks" id="ticks"></div>
+      <p class="readout" id="readout"></p>
+      <p class="readout" id="peak"></p>
+    </div>
+
+    <label class="check"><input id="showLabels" type="checkbox" checked> <span data-i18n="labels">Show names</span></label>
+
+    <h2 data-i18n="legendTitle">Colours</h2>
+    <ul id="legend" class="legend"></ul>
+
+    <h2 data-i18n="notesTitle">Notes</h2>
+    <p class="note" data-i18n="note1"></p>
+    <p class="note" data-i18n="note2"></p>
+    <p class="note" data-i18n="note3"></p>
+    <p class="note"><a href="https://github.com/shinyanakashima/30daymapchallenge-2026day29-pixel-hokkaido" data-i18n="code">Code</a></p>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
